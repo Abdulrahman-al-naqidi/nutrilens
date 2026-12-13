@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  
+  <rect width="240" height="240" rx="20" fill="#F8FAFC" />
+  <rect x="0.5" y="0.5" width="239" height="239" rx="19.5" stroke="#E2E8F0" />
+
+  
+  <circle cx="120" cy="112" r="64" fill="#ECFDF5" />
+
+  
+  <path d="M68 82V70C68 65.5817 71.5817 62 76 62H88M152 62H164C168.418 62 172 65.5817 172 70V82M172 142V154C172 158.418 168.418 162 164 162H152M88 162H76C71.5817 162 68 158.418 68 154V142" stroke="#10B981" stroke-width="3.5" stroke-linecap="round" />
+
+  
+  <rect x="96" y="74" width="48" height="10" rx="4" fill="#10B981" />
+  <rect x="90" y="86" width="60" height="64" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3" />
+
+  
+  <rect x="102" y="102" width="36" height="6" rx="3" fill="#CBD5E1" />
+  <path d="M106 118V134M112 118V134M117 118V134M123 118V134M129 118V134M134 118V134" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" />
+
+  
+  <text x="120" y="194" text-anchor="middle" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="0.04em">
+    NO PRODUCT IMAGE
+  </text>
+</svg>
