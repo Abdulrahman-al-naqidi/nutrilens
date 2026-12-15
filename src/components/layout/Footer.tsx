@@ -5,7 +5,7 @@ const TEAM_MEMBERS = [
   "Abdulrahman Al-Naqidi",
   "Engy Saeed",
   "Mayada Mahmoud",
-  "Walaa",
+  "Walaa Hisham",
 ] as const;
 
 export function Footer() {
