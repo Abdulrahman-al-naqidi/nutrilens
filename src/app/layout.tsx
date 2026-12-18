@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     { name: "Abdulrahman Al-Naqidi" },
     { name: "Engy Saeed", url: "https://github.com/Engy2003" },
     { name: "Mayada Mahmoud" },
-    { name: "Walaa" },
+    { name: "Walaa Hisham" },
   ],
   creator: "NutriLens Team",
   robots: {

@@ -7,14 +7,23 @@ export default function ProductNotFound() {
         Product Not Found
       </h2>
       <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-        This barcode is not registered in Open Food Facts yet. Try scanning another product or searching by name.
+        This barcode is not registered in Open Food Facts yet. Try scanning
+        another product or searching by name.
       </p>
-      <Link
-        href="/scan"
-        className="mt-6 rounded-full bg-emerald-500 px-6 py-2.5 text-sm font-medium text-white hover:bg-emerald-600"
-      >
-        Scan Another Product
-      </Link>
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <Link
+          href="/scan"
+          className="rounded-full bg-emerald-500 px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-emerald-600"
+        >
+          Scan Another Product
+        </Link>
+        <Link
+          href="/"
+          className="rounded-full border border-slate-200 bg-white px-6 py-2.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-[#1E293B] dark:text-slate-200 dark:hover:bg-slate-700"
+        >
+          Back to Home
+        </Link>
+      </div>
     </div>
   );
 }
