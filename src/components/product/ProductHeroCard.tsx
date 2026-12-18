@@ -194,13 +194,13 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
   return (
     <section className="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-xs sm:p-8 dark:border-slate-800 dark:bg-[#111827]">
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <div className="flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-5 lg:col-span-4 dark:border-slate-700/80">
+        <div className="flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-slate-100 p-5 lg:col-span-4 dark:border-slate-700/80 dark:bg-slate-800">
           <div className="flex items-center justify-between gap-2">
-            <span className="truncate rounded-lg bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-800">
+            <span className="truncate rounded-lg bg-white px-3 py-1 text-xs font-semibold text-slate-800 dark:bg-slate-700 dark:text-slate-100">
               {primaryBrand}
             </span>
             {quantityText && (
-              <span className="shrink-0 font-mono text-xs font-medium text-slate-500">
+              <span className="shrink-0 font-mono text-xs font-medium text-slate-500 dark:text-slate-400">
                 {quantityText}
               </span>
             )}
