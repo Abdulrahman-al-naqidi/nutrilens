@@ -41,14 +41,22 @@ interface LookupStatusCardProps {
 
 export function LookupStatusCard({ status }: LookupStatusCardProps) {
   return (
+<<<<<<< HEAD
     <article className="rounded-2xl border border-slate-200/80 bg-white/90 p-6 shadow-xs backdrop-blur-sm dark:border-slate-800 dark:bg-[#141C26]">
+=======
+    <article className="rounded-2xl border border-[#E2E8F0] bg-white p-6 dark:border-slate-800 dark:bg-[#111827]">
+>>>>>>> upstream/main
       <div className="flex items-center justify-between gap-3">
         <h2 className="text-base font-semibold text-[#0F172A] dark:text-white">
           Lookup Status
         </h2>
         <span
+<<<<<<< HEAD
           key={status.kind}
           className={`pop inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold ${STATUS_PILLS[status.kind]}`}
+=======
+          className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold ${STATUS_PILLS[status.kind]}`}
+>>>>>>> upstream/main
         >
           <StatusIcon kind={status.kind} />
           {STATUS_LABELS[status.kind]}
@@ -56,15 +64,23 @@ export function LookupStatusCard({ status }: LookupStatusCardProps) {
       </div>
 
       <p
+<<<<<<< HEAD
         key={status.message}
         className="rise mt-3 text-sm text-[#4D5D69] dark:text-slate-400"
+=======
+        className="mt-3 text-sm text-[#475569] dark:text-slate-400"
+>>>>>>> upstream/main
         aria-live="polite"
       >
         {status.message}
       </p>
 
       {status.barcode && (
+<<<<<<< HEAD
         <p className="pop mt-3 inline-flex rounded-lg bg-[#F1F5F9] px-2 py-1 font-mono text-xs text-[#0F172A] dark:bg-slate-800 dark:text-slate-200">
+=======
+        <p className="mt-3 inline-flex rounded-lg bg-[#F1F5F9] px-2 py-1 font-mono text-xs text-[#0F172A] dark:bg-slate-800 dark:text-slate-200">
+>>>>>>> upstream/main
           {status.barcode}
         </p>
       )}

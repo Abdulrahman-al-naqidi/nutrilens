@@ -38,6 +38,7 @@ export const IDLE_STATUS: ScannerStatus = {
   message:
     "Nothing scanned yet. Start the camera, type a barcode, or upload a photo.",
 };
+<<<<<<< HEAD
 
 /**
  * Deterministic bar widths (1–4) for decorative barcode artwork.
@@ -59,3 +60,5 @@ export function barcodeBars(code: string, length = 28): number[] {
 
   return bars;
 }
+=======
+>>>>>>> upstream/main

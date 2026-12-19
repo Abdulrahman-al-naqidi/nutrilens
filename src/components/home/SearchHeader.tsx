@@ -7,7 +7,11 @@ interface SearchHeaderProps {
 
 export function SearchHeader({ query, count }: SearchHeaderProps) {
   return (
+<<<<<<< HEAD
     <header className="rise">
+=======
+    <header>
+>>>>>>> upstream/main
       <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
         {query ? "Search results" : "Search products"}
       </h1>

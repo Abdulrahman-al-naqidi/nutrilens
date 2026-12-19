@@ -12,12 +12,20 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
+<<<<<<< HEAD
     <footer className="reveal mt-16 border-t border-slate-200/70 bg-white/70 backdrop-blur-sm transition-colors duration-200 dark:border-slate-800/80 dark:bg-[#0D131A]/70">
+=======
+    <footer className="mt-16 border-t border-slate-200/80 bg-white transition-colors duration-200 dark:border-slate-800/80 dark:bg-[#0B0F19]">
+>>>>>>> upstream/main
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
         <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
           <div className="flex flex-col items-center gap-2 sm:items-start">
             <Link href="/" className="inline-flex items-center gap-2">
+<<<<<<< HEAD
               <span className="logo-3d flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-emerald-400 to-emerald-600 text-white">
+=======
+              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500 text-white">
+>>>>>>> upstream/main
                 <ScanBarcode className="h-4 w-4" />
               </span>
               <span className="text-base font-bold tracking-tight text-slate-900 dark:text-white">
@@ -32,19 +40,31 @@ export function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-400">
             <Link
               href="/"
+<<<<<<< HEAD
               className="link-draw transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+=======
+              className="transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+>>>>>>> upstream/main
             >
               Home
             </Link>
             <Link
               href="/scan"
+<<<<<<< HEAD
               className="link-draw transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+=======
+              className="transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+>>>>>>> upstream/main
             >
               Scan
             </Link>
             <Link
               href="/history"
+<<<<<<< HEAD
               className="link-draw transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+=======
+              className="transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+>>>>>>> upstream/main
             >
               History
             </Link>
@@ -52,7 +72,11 @@ export function Footer() {
               href="https://world.openfoodfacts.org"
               target="_blank"
               rel="noopener noreferrer"
+<<<<<<< HEAD
               className="link-draw inline-flex items-center gap-1 transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+=======
+              className="inline-flex items-center gap-1 transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+>>>>>>> upstream/main
             >
               <span>Open Food Facts</span>
               <ExternalLink className="h-3.5 w-3.5" />
@@ -62,7 +86,11 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub Repository"
+<<<<<<< HEAD
               className="link-draw inline-flex items-center gap-1.5 transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+=======
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-emerald-600 dark:hover:text-emerald-400"
+>>>>>>> upstream/main
             >
               <svg
                 viewBox="0 0 24 24"

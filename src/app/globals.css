@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+<<<<<<< HEAD
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* ==========================================================================
@@ -1418,3 +1419,6 @@ li:hover > .icon-3d,
     transform: none;
   }
 }
+=======
+@custom-variant dark (&:where(.dark, .dark *));
+>>>>>>> upstream/main

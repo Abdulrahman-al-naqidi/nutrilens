@@ -196,7 +196,11 @@ export function LiveCameraPanel({ onDetected, onStatus }: LiveCameraPanelProps) 
   const isRunning = state === "running";
 
   return (
+<<<<<<< HEAD
     <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] border border-slate-200 bg-[#0D131A] shadow-md dark:border-slate-800">
+=======
+    <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] border border-[#E2E8F0] bg-[#0B0F19] dark:border-slate-800">
+>>>>>>> upstream/main
       <div
         id={regionId}
         className="h-full w-full [&_video]:!h-full [&_video]:!w-full [&_video]:object-cover"
@@ -205,8 +209,12 @@ export function LiveCameraPanel({ onDetected, onStatus }: LiveCameraPanelProps) 
       {isRunning ? (
         <>
           <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-4 px-6 pb-16 pt-6">
+<<<<<<< HEAD
             <div className="scan-frame relative h-[40%] max-h-[220px] w-[78%] max-w-[420px] rounded-2xl border border-emerald-300/60">
               <span className="scan-laser" aria-hidden="true" />
+=======
+            <div className="relative h-[40%] max-h-[220px] w-[78%] max-w-[420px] rounded-2xl border border-emerald-300/60 shadow-[0_0_0_9999px_rgba(2,6,23,0.45)]">
+>>>>>>> upstream/main
               <span className="absolute -left-0.5 -top-0.5 h-6 w-6 rounded-tl-2xl border-l-2 border-t-2 border-emerald-300" />
               <span className="absolute -right-0.5 -top-0.5 h-6 w-6 rounded-tr-2xl border-r-2 border-t-2 border-emerald-300" />
               <span className="absolute -bottom-0.5 -left-0.5 h-6 w-6 rounded-bl-2xl border-b-2 border-l-2 border-emerald-300" />
@@ -221,7 +229,11 @@ export function LiveCameraPanel({ onDetected, onStatus }: LiveCameraPanelProps) 
             <button
               type="button"
               onClick={() => void handleStop()}
+<<<<<<< HEAD
               className="btn-press inline-flex items-center gap-2 rounded-xl border border-white/25 bg-black/40 px-4 py-2 text-sm font-medium text-white backdrop-blur transition-colors hover:bg-black/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
+=======
+              className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-black/40 px-4 py-2 text-sm font-medium text-white backdrop-blur transition-colors hover:bg-black/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
+>>>>>>> upstream/main
             >
               <CameraOff className="h-4 w-4" />
               Stop camera
@@ -242,7 +254,11 @@ export function LiveCameraPanel({ onDetected, onStatus }: LiveCameraPanelProps) 
             <button
               type="button"
               onClick={() => void handleRetry()}
+<<<<<<< HEAD
               className="btn-shine inline-flex items-center gap-2 rounded-xl bg-[#047857] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#065F46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
+=======
+              className="inline-flex items-center gap-2 rounded-xl bg-[#047857] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#065F46] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
+>>>>>>> upstream/main
             >
               <RotateCcw className="h-4 w-4" />
               {state === "stopped" ? "Start camera" : "Try again"}
