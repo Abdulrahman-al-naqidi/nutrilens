@@ -122,7 +122,10 @@ export function IngredientsAdditives({ product }: IngredientsAdditivesProps) {
   );
 
   return (
-    <div className="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-xs sm:p-7 dark:border-slate-800 dark:bg-[#111827]">
+    <div
+      data-tilt="3"
+      className="reveal rounded-2xl border border-slate-200/70 bg-white/90 p-6 shadow-xs backdrop-blur-sm sm:p-7 dark:border-slate-800 dark:bg-[#141C26]"
+    >
       <h2 className="text-lg font-bold text-slate-900 dark:text-white">
         Ingredients &amp; Allergens
       </h2>
@@ -135,7 +138,7 @@ export function IngredientsAdditives({ product }: IngredientsAdditivesProps) {
       </p>
 
       {allergensList.length > 0 && (
-        <div className="mt-4 inline-flex flex-wrap items-center gap-1.5 rounded-lg border border-amber-300/60 bg-[#FEF3C7]/85 px-3 py-1.5 text-xs font-semibold text-[#92400E] dark:border-amber-700/40 dark:bg-[#451A03]/70 dark:text-[#FCD34D]">
+        <div className="pop mt-4 inline-flex flex-wrap items-center gap-1.5 rounded-lg border border-amber-300/60 bg-[#FEF3C7]/85 px-3 py-1.5 text-xs font-semibold text-[#92400E] dark:border-amber-700/40 dark:bg-[#451A03]/70 dark:text-[#FCD34D]">
           <span>Allergens:</span>
           <span>{allergensList.join(", ")}</span>
         </div>
@@ -152,13 +155,14 @@ export function IngredientsAdditives({ product }: IngredientsAdditivesProps) {
           </p>
         ) : (
           <div className="mt-3 space-y-2.5">
-            {additives.map((item) => {
+            {additives.map((item, itemIndex) => {
               const isOpen = openCode === item.code;
               const dotClass = RISK_DOT[item.risk] || "bg-slate-400";
               return (
                 <div
                   key={item.code}
-                  className="overflow-hidden rounded-xl border border-slate-200/80 bg-[#F8FAFC] dark:border-slate-800 dark:bg-[#1E293B]/75"
+                  style={{ "--i": itemIndex } as React.CSSProperties}
+                  className="pop overflow-hidden rounded-xl border border-slate-200/80 bg-[#F4F7F5] transition-shadow hover:shadow-sm dark:border-slate-800 dark:bg-[#1D2733]/75"
                 >
                   <button
                     type="button"
@@ -173,21 +177,21 @@ export function IngredientsAdditives({ product }: IngredientsAdditivesProps) {
                   >
                     <span className="flex items-center gap-2.5">
                       <span
-                        className={`h-2.5 w-2.5 shrink-0 rounded-full ${dotClass}`}
+                        className={`h-2.5 w-2.5 shrink-0 rounded-full ${dotClass} ${isOpen ? "glow-pulse" : ""}`}
                       />
                       <span className="font-mono font-bold">{item.code}</span>
                       <span className="text-slate-400">·</span>
                       <span>{item.name}</span>
                     </span>
                     <ChevronDown
-                      className={`h-4 w-4 text-slate-400 transition-transform ${
+                      className={`h-4 w-4 text-slate-400 transition-transform duration-500 ${
                         isOpen ? "rotate-180" : ""
                       }`}
                     />
                   </button>
 
                   {isOpen && (
-                    <div className="px-4 pb-3.5 pt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                    <div className="accordion-in px-4 pb-3.5 pt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                       {item.description}
                     </div>
                   )}

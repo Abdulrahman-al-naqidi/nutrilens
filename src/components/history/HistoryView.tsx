@@ -34,7 +34,7 @@ export function HistoryView() {
 
   return (
     <>
-      <div className="flex flex-wrap items-end justify-between gap-4">
+      <div className="rise flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
             Scan history
@@ -56,14 +56,14 @@ export function HistoryView() {
                 <button
                   type="button"
                   onClick={handleClear}
-                  className="rounded-full bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
+                  className="btn-press pop rounded-full bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700"
                 >
                   Delete all
                 </button>
                 <button
                   type="button"
                   onClick={() => setConfirmingClear(false)}
-                  className="rounded-full border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="btn-press pop rounded-full border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   Cancel
                 </button>
@@ -72,7 +72,7 @@ export function HistoryView() {
               <button
                 type="button"
                 onClick={() => setConfirmingClear(true)}
-                className="inline-flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+                className="btn-press inline-flex items-center gap-2 rounded-full border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
               >
                 <Trash2 className="h-4 w-4" />
                 Clear history
@@ -88,7 +88,7 @@ export function HistoryView() {
             {Array.from({ length: 4 }).map((_, i) => (
               <li
                 key={i}
-                className="h-32 animate-pulse rounded-2xl bg-slate-200/70 dark:bg-slate-800/70"
+                className="shimmer h-32 animate-pulse rounded-2xl bg-slate-200/70 dark:bg-slate-800/70"
               />
             ))}
           </ul>
@@ -102,8 +102,13 @@ export function HistoryView() {
                 <EmptyHistory filtered onShowAll={() => setFilter("all")} />
               ) : (
                 <ul className="grid gap-4 md:grid-cols-2">
-                  {visibleItems.map((item) => (
-                    <HistoryCard key={item.code} item={item} onRemove={removeScan} />
+                  {visibleItems.map((item, index) => (
+                    <HistoryCard
+                      key={item.code}
+                      item={item}
+                      index={index}
+                      onRemove={removeScan}
+                    />
                   ))}
                 </ul>
               )}

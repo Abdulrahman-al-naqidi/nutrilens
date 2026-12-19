@@ -11,19 +11,25 @@ import { formatScanTime } from "./historyUtils";
 interface HistoryCardProps {
   item: ScannedItem;
   onRemove: (code: string) => void;
+  /** Position in the list, used to stagger the entrance animation */
+  index?: number;
 }
 
-export function HistoryCard({ item, onRemove }: HistoryCardProps) {
+export function HistoryCard({ item, onRemove, index = 0 }: HistoryCardProps) {
   const [imageFailed, setImageFailed] = useState(false);
   const score = NUTRISCORE_STYLES[item.nutriscore_grade] ?? NUTRISCORE_STYLES.unknown;
   const nova = getNovaInfo(item.nova_group);
   const imageSrc = !imageFailed && item.image_url ? item.image_url : "/placeholder-product.svg";
 
   return (
-    <li className="group relative">
+    <li
+      className="reveal-flip group relative"
+      style={{ "--i": index % 6 } as React.CSSProperties}
+    >
       <Link
         href={`/product/${item.code}`}
-        className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-4 pr-12 transition-colors hover:border-emerald-500/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500 dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-emerald-400/60"
+        data-tilt="6"
+        className="flex gap-4 rounded-2xl border border-slate-200/80 bg-white/90 p-4 pr-12 shadow-xs transition-colors hover:border-emerald-500/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500 dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-emerald-400/60"
       >
         <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-800">
           <Image
@@ -31,7 +37,7 @@ export function HistoryCard({ item, onRemove }: HistoryCardProps) {
             alt={item.product_name}
             fill
             sizes="96px"
-            className="object-contain p-1"
+            className="img-fade object-contain p-1"
             onError={() => setImageFailed(true)}
           />
         </div>
@@ -48,7 +54,7 @@ export function HistoryCard({ item, onRemove }: HistoryCardProps) {
           <div className="mt-auto flex flex-wrap items-center gap-2 pt-3">
             <span
               title={score.description}
-              className={`flex h-7 min-w-7 items-center justify-center rounded-md px-2 text-sm font-bold ${score.bg} ${score.text}`}
+              className={`pop flex h-7 min-w-7 items-center justify-center rounded-md px-2 text-sm font-bold ${score.bg} ${score.text}`}
             >
               {score.label}
             </span>
@@ -74,7 +80,7 @@ export function HistoryCard({ item, onRemove }: HistoryCardProps) {
         type="button"
         onClick={() => onRemove(item.code)}
         aria-label={`Remove ${item.product_name} from history`}
-        className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full text-slate-400 transition-colors hover:bg-red-50 hover:text-red-600 focus-visible:outline-2 focus-visible:outline-red-500 dark:hover:bg-red-500/10 dark:hover:text-red-400"
+        className="btn-press absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded-full text-slate-400 transition-colors hover:rotate-90 hover:bg-red-50 hover:text-red-600 focus-visible:outline-2 focus-visible:outline-red-500 dark:hover:bg-red-500/10 dark:hover:text-red-400"
       >
         <X className="h-4 w-4" />
       </button>

@@ -86,7 +86,13 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F172A] antialiased transition-colors duration-200 dark:bg-[#0B0F19] dark:text-[#F8FAFC] font-sans pb-20 md:pb-0">
+      <body className="flex min-h-screen flex-col bg-[#F3F7F4] text-slate-900 antialiased transition-colors duration-200 dark:bg-[#0D131A] dark:text-[#E3EAEF] font-sans pb-20 md:pb-0">
+        <div className="ambient" aria-hidden="true">
+          <i />
+          <i />
+          <i />
+        </div>
+        <div className="scroll-progress" aria-hidden="true" />
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

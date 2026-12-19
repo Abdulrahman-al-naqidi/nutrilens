@@ -38,3 +38,24 @@ export const IDLE_STATUS: ScannerStatus = {
   message:
     "Nothing scanned yet. Start the camera, type a barcode, or upload a photo.",
 };
+
+/**
+ * Deterministic bar widths (1–4) for decorative barcode artwork.
+ * The same code always produces the same bars, so the 3D scan animation
+ * visibly "is" the barcode the customer just scanned.
+ */
+export function barcodeBars(code: string, length = 28): number[] {
+  const digits = (code.replace(/\D/g, "") || "3017620422003")
+    .split("")
+    .map((char) => Number(char));
+  const bars: number[] = [];
+  let seed = 7;
+
+  for (let i = 0; i < length; i += 1) {
+    const digit = digits[i % digits.length];
+    seed = (seed * 31 + digit + i) % 97;
+    bars.push(1 + ((seed + digit) % 4));
+  }
+
+  return bars;
+}

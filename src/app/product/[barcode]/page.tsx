@@ -134,7 +134,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
+      <div className="rise mb-6 flex flex-wrap items-center justify-between gap-4">
         <nav
           aria-label="Breadcrumb"
           className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400"
@@ -161,7 +161,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         </nav>
 
         <div className="flex items-center gap-2.5">
-          <span className="rounded-xl border border-slate-200/80 bg-slate-100/90 px-3.5 py-2 font-mono text-xs font-medium text-slate-600 dark:border-slate-800 dark:bg-[#1E293B] dark:text-slate-300">
+          <span className="pop rounded-xl border border-slate-200/80 bg-slate-100/90 px-3.5 py-2 font-mono text-xs font-medium text-slate-600 dark:border-slate-800 dark:bg-[#1D2733] dark:text-slate-300">
             EAN {displayCode}
           </span>
           <ProductActions product={product} />

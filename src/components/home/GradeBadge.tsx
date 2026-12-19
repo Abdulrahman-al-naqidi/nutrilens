@@ -11,9 +11,8 @@ export function NutriScoreBadge({ grade }: { grade?: string | null }) {
   return (
     <span
       title={`Nutri-Score: ${style.description}`}
-      className={`inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-xs font-bold ${style.bg} ${style.text}`}
+      className={`pop inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-xs font-bold shadow-xs ${style.bg} ${style.text}`}
     >
-      <span className="font-medium opacity-80">Nutri</span>
       {style.label}
     </span>
   );
@@ -25,7 +24,7 @@ export function NovaBadge({ group }: { group?: NovaGroup | number | null }) {
   return (
     <span
       title={`NOVA ${group}: ${info.title}`}
-      className={`inline-flex items-center rounded-md px-2 py-0.5 text-xs font-bold ${info.color}`}
+      className={`pop inline-flex items-center rounded-md px-2 py-0.5 text-xs font-bold shadow-xs ${info.color}`}
     >
       NOVA {group}
     </span>
