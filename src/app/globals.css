@@ -68,7 +68,19 @@ body {
 }
 
 /* ==========================================================================
-   Ambient aurora background (fixed, behind everything)
+   Light theme background: soft mint green fading into fresh white.
+   Calm on the eyes, and it matches the green + white of the other pages.
+   (Unlayered, so it overrides the body's utility background in layout.tsx.
+   Dark mode is untouched.)
+   ========================================================================== */
+html:not(.dark) body {
+  background-color: #ffffff;
+  background-image: linear-gradient(180deg, #e6f6ed 0%, #f1faf5 38%, #fbfefc 72%, #ffffff 100%);
+  background-attachment: fixed;
+}
+
+/* ==========================================================================
+   Ambient background glow (fixed, behind everything)
    ========================================================================== */
 .ambient {
   position: fixed;
@@ -80,7 +92,7 @@ body {
 .ambient i {
   position: absolute;
   border-radius: 9999px;
-  filter: blur(90px);
+  filter: blur(100px);
   will-change: transform;
   animation: drift 24s ease-in-out infinite alternate;
 }
@@ -89,16 +101,16 @@ body {
   height: 46vmax;
   left: -12vmax;
   top: -14vmax;
-  background: #a7f3d0;
-  opacity: 0.5;
+  background: #bbf0d3;
+  opacity: 0.55;
 }
 .ambient i:nth-child(2) {
   width: 38vmax;
   height: 38vmax;
   right: -10vmax;
   top: 18vh;
-  background: #cdeee4;
-  opacity: 0.55;
+  background: #d3f5e2;
+  opacity: 0.6;
   animation-duration: 30s;
   animation-delay: -8s;
 }
@@ -107,8 +119,8 @@ body {
   height: 34vmax;
   left: 22vw;
   bottom: -18vmax;
-  background: #d9f2c5;
-  opacity: 0.4;
+  background: #e3f8d8;
+  opacity: 0.35;
   animation-duration: 36s;
   animation-delay: -14s;
 }
