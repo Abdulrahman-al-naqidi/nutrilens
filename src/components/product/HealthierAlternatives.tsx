@@ -237,11 +237,7 @@ export function HealthierAlternatives({
       : `Filtered for products available in ${activeRegionLabel}`;
 
   return (
-<<<<<<< HEAD
     <section className="reveal mt-10">
-=======
-    <section className="mt-10">
->>>>>>> upstream/main
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
@@ -253,11 +249,7 @@ export function HealthierAlternatives({
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
-<<<<<<< HEAD
           <label className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 dark:border-slate-700 dark:bg-[#1D2733] dark:text-slate-200">
-=======
-          <label className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 dark:border-slate-700 dark:bg-[#1E293B] dark:text-slate-200">
->>>>>>> upstream/main
             <Globe className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
             <span className="text-slate-400">Market:</span>
             <select
@@ -270,11 +262,7 @@ export function HealthierAlternatives({
                 <option
                   key={opt.code}
                   value={opt.code}
-<<<<<<< HEAD
                   className="bg-white text-slate-900 dark:bg-[#141C26] dark:text-white"
-=======
-                  className="bg-white text-slate-900 dark:bg-[#111827] dark:text-white"
->>>>>>> upstream/main
                 >
                   {opt.code === "AUTO" ? autoOptionText : opt.label}
                 </option>
@@ -289,11 +277,7 @@ export function HealthierAlternatives({
       </div>
 
       {alternatives.length === 0 ? (
-<<<<<<< HEAD
         <div className="rise mt-5 flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-300/80 bg-white/70 px-6 py-10 text-center dark:border-slate-700/80 dark:bg-[#141C26]/70">
-=======
-        <div className="mt-5 flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-300/80 bg-white/70 px-6 py-10 text-center dark:border-slate-700/80 dark:bg-[#111827]/70">
->>>>>>> upstream/main
           <SearchX className="h-8 w-8 text-slate-400 dark:text-slate-500" />
           <p className="mt-3 text-sm font-semibold text-slate-800 dark:text-slate-200">
             No higher-rated alternatives found in {categoryTitle}
@@ -311,11 +295,7 @@ export function HealthierAlternatives({
               <button
                 type="button"
                 onClick={() => handleMarketChange("GLOBAL")}
-<<<<<<< HEAD
                 className="btn-shine rounded-xl bg-emerald-500 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-emerald-600"
-=======
-                className="rounded-xl bg-emerald-500 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-emerald-600"
->>>>>>> upstream/main
               >
                 Switch to Global Catalog
               </button>
@@ -324,11 +304,7 @@ export function HealthierAlternatives({
               <button
                 type="button"
                 onClick={() => handleMarketChange("AUTO")}
-<<<<<<< HEAD
                 className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-[#1D2733] dark:text-slate-200"
-=======
-                className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-[#1E293B] dark:text-slate-200"
->>>>>>> upstream/main
               >
                 Reset to {autoOptionText}
               </button>
@@ -337,11 +313,7 @@ export function HealthierAlternatives({
         </div>
       ) : (
         <div className="mt-5 grid grid-cols-1 gap-5 md:grid-cols-3">
-<<<<<<< HEAD
           {alternatives.map((alt, altIndex) => {
-=======
-          {alternatives.map((alt) => {
->>>>>>> upstream/main
             const altGrade = resolveNutriScoreGrade(alt);
             const activeMeta = isActiveGrade(altGrade)
               ? NUTRI_SCORE_META[altGrade]
@@ -360,13 +332,9 @@ export function HealthierAlternatives({
             return (
               <div
                 key={alt.code}
-<<<<<<< HEAD
                 data-tilt="8"
                 style={{ "--i": altIndex } as React.CSSProperties}
                 className="reveal-flip flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-5 shadow-xs transition-all hover:border-emerald-500/40 dark:border-slate-800 dark:bg-[#141C26]"
-=======
-                className="flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-5 shadow-xs transition-all hover:border-emerald-500/40 dark:border-slate-800 dark:bg-[#111827]"
->>>>>>> upstream/main
               >
                 <div>
                   <div className="flex items-start justify-between gap-3">
@@ -411,11 +379,7 @@ export function HealthierAlternatives({
                   <button
                     type="button"
                     onClick={() => setSelectedAlt(alt)}
-<<<<<<< HEAD
                     className="btn-press rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700/80 dark:bg-[#1D2733] dark:text-slate-200 dark:hover:bg-slate-700"
-=======
-                    className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700/80 dark:bg-[#1E293B] dark:text-slate-200 dark:hover:bg-slate-700"
->>>>>>> upstream/main
                   >
                     View Comparison
                   </button>
@@ -432,19 +396,11 @@ export function HealthierAlternatives({
           aria-modal="true"
           aria-labelledby="comparison-modal-title"
           onClick={() => setSelectedAlt(null)}
-<<<<<<< HEAD
           className="modal-backdrop fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm"
         >
           <div
             onClick={(e) => e.stopPropagation()}
             className="modal-card w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-6 shadow-xl dark:border-slate-800 dark:bg-[#141C26]"
-=======
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-xs"
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-6 shadow-xl dark:border-slate-800 dark:bg-[#111827]"
->>>>>>> upstream/main
           >
             <div className="flex items-center justify-between">
               <h3
@@ -465,11 +421,7 @@ export function HealthierAlternatives({
 
             <div className="mt-5 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800">
               <table className="w-full text-left text-xs">
-<<<<<<< HEAD
                 <thead className="bg-slate-50 text-slate-600 dark:bg-[#1D2733] dark:text-slate-300">
-=======
-                <thead className="bg-slate-50 text-slate-600 dark:bg-[#1E293B] dark:text-slate-300">
->>>>>>> upstream/main
                   <tr>
                     <th className="p-3 font-semibold">Metric</th>
                     <th className="p-3 font-semibold">Current</th>
@@ -587,11 +539,7 @@ export function HealthierAlternatives({
               </button>
               <Link
                 href={`/product/${selectedAlt.code}`}
-<<<<<<< HEAD
                 className="btn-shine inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-600"
-=======
-                className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-600"
->>>>>>> upstream/main
               >
                 <span>Open Full Analysis</span>
                 <ArrowRight className="h-3.5 w-3.5" />

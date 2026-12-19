@@ -3,7 +3,6 @@ import Link from "next/link";
 export default function ProductNotFound() {
   return (
     <div className="mx-auto flex max-w-md flex-col items-center justify-center px-4 py-20 text-center">
-<<<<<<< HEAD
       <div className="cube-wrap rise" aria-hidden="true">
         <div className="cube" style={{ "--s": "64px", animationDuration: "14s" } as React.CSSProperties}>
           {["f1", "f2", "f3", "f4", "f5", "f6"].map((face) => (
@@ -27,29 +26,12 @@ export default function ProductNotFound() {
         <Link
           href="/scan"
           className="btn-shine rounded-full bg-emerald-500 px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-emerald-600"
-=======
-      <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
-        Product Not Found
-      </h2>
-      <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-        This barcode is not registered in Open Food Facts yet. Try scanning
-        another product or searching by name.
-      </p>
-      <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-        <Link
-          href="/scan"
-          className="rounded-full bg-emerald-500 px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-emerald-600"
->>>>>>> upstream/main
         >
           Scan Another Product
         </Link>
         <Link
           href="/"
-<<<<<<< HEAD
           className="btn-press rounded-full border border-slate-200 bg-white px-6 py-2.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-[#1D2733] dark:text-slate-200 dark:hover:bg-slate-700"
-=======
-          className="rounded-full border border-slate-200 bg-white px-6 py-2.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-700 dark:bg-[#1E293B] dark:text-slate-200 dark:hover:bg-slate-700"
->>>>>>> upstream/main
         >
           Back to Home
         </Link>

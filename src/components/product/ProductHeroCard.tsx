@@ -22,7 +22,6 @@ import {
   type EnrichedProduct,
 } from "@/lib/product-logic";
 
-<<<<<<< HEAD
 /** Sparkle burst that fires when the product lands on the stage. */
 const SPARKS = Array.from({ length: 14 }, (_, i) => {
   const angle = (i / 14) * Math.PI * 2;
@@ -33,8 +32,6 @@ const SPARKS = Array.from({ length: 14 }, (_, i) => {
   };
 });
 
-=======
->>>>>>> upstream/main
 interface ProductHeroCardProps {
   product: Product;
 }
@@ -205,18 +202,12 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
   const verdict = getHealthVerdict();
 
   return (
-<<<<<<< HEAD
     <section className="rise rounded-2xl border border-slate-200/70 bg-white/90 p-6 shadow-sm backdrop-blur-sm sm:p-8 dark:border-slate-800 dark:bg-[#141C26]">
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
         <div
           data-tilt="6"
           className="flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/80 bg-gradient-to-b from-slate-100 to-emerald-50/70 p-5 lg:col-span-4 dark:border-slate-700/80 dark:from-slate-800 dark:to-slate-900"
         >
-=======
-    <section className="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-xs sm:p-8 dark:border-slate-800 dark:bg-[#111827]">
-      <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <div className="flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-slate-100 p-5 lg:col-span-4 dark:border-slate-700/80 dark:bg-slate-800">
->>>>>>> upstream/main
           <div className="flex items-center justify-between gap-2">
             <span className="truncate rounded-lg bg-white px-3 py-1 text-xs font-semibold text-slate-800 dark:bg-slate-700 dark:text-slate-100">
               {primaryBrand}
@@ -228,7 +219,6 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
             )}
           </div>
 
-<<<<<<< HEAD
           <div className="stage-scene my-4 h-60">
             <span className="stage-beam" aria-hidden="true" />
             <span className="stage-pedestal" aria-hidden="true" />
@@ -253,14 +243,6 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
                 alt={cleanProductName}
               />
             </div>
-=======
-          <div className="my-4 flex h-56 items-center justify-center">
-            <ProductImage
-              key={heroImageUrl || "fallback"}
-              src={heroImageUrl}
-              alt={cleanProductName}
-            />
->>>>>>> upstream/main
           </div>
         </div>
 
@@ -274,12 +256,8 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
             </h1>
 
             <div
-<<<<<<< HEAD
               style={{ "--d": "1100ms" } as React.CSSProperties}
               className={`rise sweep mt-5 flex items-center gap-3 rounded-xl border px-4 py-3 text-xs font-medium sm:text-sm ${verdict.style}`}
-=======
-              className={`mt-5 flex items-center gap-3 rounded-xl border px-4 py-3 text-xs font-medium sm:text-sm ${verdict.style}`}
->>>>>>> upstream/main
             >
               {verdict.icon}
               <span>{verdict.text}</span>
@@ -287,14 +265,10 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
           </div>
 
           <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
-<<<<<<< HEAD
             <div
               style={{ "--d": "1250ms" } as React.CSSProperties}
               className="rise rounded-2xl border border-slate-200/70 bg-[#F4F7F5]/90 p-4 dark:border-slate-800/80 dark:bg-[#1D2733]/75"
             >
-=======
-            <div className="rounded-2xl border border-slate-200/70 bg-[#F8FAFC] p-4 dark:border-slate-800/80 dark:bg-[#1E293B]/75">
->>>>>>> upstream/main
               <div className="flex items-center justify-between">
                 <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
                   Nutri-Score
@@ -314,18 +288,13 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
               </div>
 
               <div className="mt-3.5 flex items-center gap-1.5">
-<<<<<<< HEAD
                 {NUTRI_SCORE_GRADES.map((grade, gradeIndex) => {
-=======
-                {NUTRI_SCORE_GRADES.map((grade) => {
->>>>>>> upstream/main
                   const isSelected = activeNutriGrade === grade;
                   const visual = NUTRI_SCORE_META[grade];
                   return (
                     <span
                       key={grade}
                       aria-current={isSelected ? "true" : undefined}
-<<<<<<< HEAD
                       style={
                         {
                           "--i": gradeIndex,
@@ -340,19 +309,6 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
                       className={`flip-in flex items-center justify-center uppercase transition-all ${
                         isSelected
                           ? "glow-pulse h-11 w-11 scale-105 rounded-xl text-lg font-black shadow-md ring-2 ring-slate-900/15 dark:ring-white/25"
-=======
-                      style={{
-                        backgroundColor: isSelected
-                          ? visual.activeBg
-                          : visual.inactiveBg,
-                        color: isSelected
-                          ? visual.activeText
-                          : visual.inactiveText,
-                      }}
-                      className={`flex items-center justify-center uppercase transition-all ${
-                        isSelected
-                          ? "h-11 w-11 scale-105 rounded-xl text-lg font-black shadow-md ring-2 ring-slate-900/15 dark:ring-white/25"
->>>>>>> upstream/main
                           : "h-8 w-8 rounded-lg text-xs font-bold opacity-85"
                       }`}
                     >
@@ -367,14 +323,10 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
               </p>
             </div>
 
-<<<<<<< HEAD
             <div
               style={{ "--d": "1370ms" } as React.CSSProperties}
               className="rise rounded-2xl border border-slate-200/70 bg-[#F4F7F5]/90 p-4 dark:border-slate-800/80 dark:bg-[#1D2733]/75"
             >
-=======
-            <div className="rounded-2xl border border-slate-200/70 bg-[#F8FAFC] p-4 dark:border-slate-800/80 dark:bg-[#1E293B]/75">
->>>>>>> upstream/main
               <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
                 Processing Level
               </span>
@@ -396,15 +348,10 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
                     return (
                       <span
                         key={bar}
-<<<<<<< HEAD
                         style={
                           { height: `${8 + bar * 3}px`, "--i": bar } as React.CSSProperties
                         }
                         className={`bar-grow-y w-1 rounded-full ${
-=======
-                        style={{ height: `${8 + bar * 3}px` }}
-                        className={`w-1 rounded-full ${
->>>>>>> upstream/main
                           active && novaDetails
                             ? novaDetails.bar
                             : "bg-slate-300 dark:bg-slate-700"
@@ -420,14 +367,10 @@ export function ProductHeroCard({ product }: ProductHeroCardProps) {
               </p>
             </div>
 
-<<<<<<< HEAD
             <div
               style={{ "--d": "1490ms" } as React.CSSProperties}
               className="rise rounded-2xl border border-slate-200/70 bg-[#F4F7F5]/90 p-4 dark:border-slate-800/80 dark:bg-[#1D2733]/75"
             >
-=======
-            <div className="rounded-2xl border border-slate-200/70 bg-[#F8FAFC] p-4 dark:border-slate-800/80 dark:bg-[#1E293B]/75">
->>>>>>> upstream/main
               <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
                 Environmental Impact
               </span>

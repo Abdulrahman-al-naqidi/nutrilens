@@ -93,11 +93,7 @@ export function UploadPanel({ onDetected, onStatus }: UploadPanelProps) {
   const isDecoding = phase === "decoding";
 
   return (
-<<<<<<< HEAD
     <div className="rounded-[20px] border border-slate-200/80 bg-white/90 p-5 shadow-sm backdrop-blur-sm sm:p-6 dark:border-slate-800 dark:bg-[#141C26]">
-=======
-    <div className="rounded-[20px] border border-[#E2E8F0] bg-white p-5 sm:p-6 dark:border-slate-800 dark:bg-[#111827]">
->>>>>>> upstream/main
       <div id={regionId} className="hidden" />
 
       <label
@@ -108,7 +104,6 @@ export function UploadPanel({ onDetected, onStatus }: UploadPanelProps) {
         }}
         onDragLeave={() => setIsDragging(false)}
         onDrop={handleDrop}
-<<<<<<< HEAD
         className={`flex cursor-pointer flex-col items-center justify-center gap-3 rounded-2xl border-2 border-dashed px-6 py-14 text-center transition-all duration-300 ${
           isDragging
             ? "border-[#047857] bg-[#ECFDF5] dark:border-emerald-500 dark:bg-emerald-500/10"
@@ -116,15 +111,6 @@ export function UploadPanel({ onDetected, onStatus }: UploadPanelProps) {
         }`}
       >
         <span className={`flex h-12 w-12 items-center justify-center rounded-xl bg-[#ECFDF5] text-[#047857] dark:bg-emerald-500/10 dark:text-emerald-300 ${isDragging ? "scale-125 -rotate-6" : "float-soft"} transition-transform duration-300`}>
-=======
-        className={`flex cursor-pointer flex-col items-center justify-center gap-3 rounded-2xl border-2 border-dashed px-6 py-14 text-center transition-colors ${
-          isDragging
-            ? "border-[#047857] bg-[#ECFDF5] dark:border-emerald-500 dark:bg-emerald-500/10"
-            : "border-[#E2E8F0] bg-[#F8FAFC] hover:border-[#047857] dark:border-slate-800 dark:bg-slate-900/60 dark:hover:border-emerald-500"
-        }`}
-      >
-        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#ECFDF5] text-[#047857] dark:bg-emerald-500/10 dark:text-emerald-300">
->>>>>>> upstream/main
           {isDecoding ? (
             <LoaderCircle className="h-5 w-5 animate-spin" />
           ) : (

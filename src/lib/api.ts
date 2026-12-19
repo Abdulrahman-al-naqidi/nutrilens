@@ -89,21 +89,16 @@ export async function getHealthierAlternatives(
   }
 }
 
-<<<<<<< HEAD
 export async function searchProductsByName(
   query: string,
   countryTag?: string
 ): Promise<Product[]> {
-=======
-export async function searchProductsByName(query: string): Promise<Product[]> {
->>>>>>> upstream/main
   const cleanQuery = query.trim();
   if (!cleanQuery) return [];
 
   try {
     const url = `${BASE_URL}/cgi/search.pl?search_terms=${encodeURIComponent(
       cleanQuery
-<<<<<<< HEAD
     )}&search_simple=1&action=process&json=1${
       countryTag
         ? `&tagtype_0=countries&tag_contains_0=contains&tag_0=${encodeURIComponent(
@@ -111,9 +106,6 @@ export async function searchProductsByName(query: string): Promise<Product[]> {
           )}`
         : ""
     }&page_size=12&fields=code,product_name,brands,quantity,image_front_small_url,nutriscore_grade,nova_group`;
-=======
-    )}&search_simple=1&action=process&json=1&page_size=12&fields=code,product_name,brands,quantity,image_front_small_url,nutriscore_grade,nova_group`;
->>>>>>> upstream/main
 
     const res = await fetch(url, {
       headers: { "User-Agent": USER_AGENT },

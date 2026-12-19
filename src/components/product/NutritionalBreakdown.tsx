@@ -77,14 +77,10 @@ export function NutritionalBreakdown({ product }: NutritionalBreakdownProps) {
   ];
 
   return (
-<<<<<<< HEAD
     <div
       data-tilt="3"
       className="reveal rounded-2xl border border-slate-200/70 bg-white/90 p-6 shadow-xs backdrop-blur-sm sm:p-7 dark:border-slate-800 dark:bg-[#141C26]"
     >
-=======
-    <div className="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-xs sm:p-7 dark:border-slate-800 dark:bg-[#111827]">
->>>>>>> upstream/main
       <div className="flex items-start justify-between gap-2">
         <div>
           <h2 className="text-lg font-bold text-slate-900 dark:text-white">
@@ -94,21 +90,13 @@ export function NutritionalBreakdown({ product }: NutritionalBreakdownProps) {
             Traffic-light analysis per 100g
           </p>
         </div>
-<<<<<<< HEAD
         <span className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600 dark:bg-[#1D2733] dark:text-slate-300">
-=======
-        <span className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600 dark:bg-[#1E293B] dark:text-slate-300">
->>>>>>> upstream/main
           Per 100g
         </span>
       </div>
 
       <div className="mt-6 space-y-5">
-<<<<<<< HEAD
         {rows.map((row, rowIndex) => {
-=======
-        {rows.map((row) => {
->>>>>>> upstream/main
           const style = LEVEL_STYLES[row.level];
           return (
             <div key={row.label}>
@@ -121,28 +109,17 @@ export function NutritionalBreakdown({ product }: NutritionalBreakdownProps) {
                     {row.valueText}
                   </span>
                   <span
-<<<<<<< HEAD
                     className={`pop rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${style.pill}`}
-=======
-                    className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${style.pill}`}
->>>>>>> upstream/main
                   >
                     {style.label}
                   </span>
                 </div>
               </div>
 
-<<<<<<< HEAD
               <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-200/80 dark:bg-[#1D2733]">
                 <div
                   style={{ width: `${row.widthPct}%`, "--i": rowIndex } as React.CSSProperties}
                   className={`bar-grow h-full rounded-full ${style.bar}`}
-=======
-              <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-200/80 dark:bg-[#1E293B]">
-                <div
-                  style={{ width: `${row.widthPct}%` }}
-                  className={`h-full rounded-full transition-all duration-300 ${style.bar}`}
->>>>>>> upstream/main
                 />
               </div>
             </div>
@@ -151,11 +128,7 @@ export function NutritionalBreakdown({ product }: NutritionalBreakdownProps) {
       </div>
 
       <div className="mt-6 grid grid-cols-2 gap-3.5">
-<<<<<<< HEAD
         <div className="pop rounded-xl border border-slate-200/70 bg-[#F4F7F5] p-3.5 dark:border-slate-800/80 dark:bg-[#1D2733]/75">
-=======
-        <div className="rounded-xl border border-slate-200/70 bg-[#F8FAFC] p-3.5 dark:border-slate-800/80 dark:bg-[#1E293B]/75">
->>>>>>> upstream/main
           <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
             Protein
           </p>
@@ -164,11 +137,7 @@ export function NutritionalBreakdown({ product }: NutritionalBreakdownProps) {
           </p>
         </div>
 
-<<<<<<< HEAD
         <div className="pop rounded-xl border border-slate-200/70 bg-[#F4F7F5] p-3.5 dark:border-slate-800/80 dark:bg-[#1D2733]/75">
-=======
-        <div className="rounded-xl border border-slate-200/70 bg-[#F8FAFC] p-3.5 dark:border-slate-800/80 dark:bg-[#1E293B]/75">
->>>>>>> upstream/main
           <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
             Fiber
           </p>

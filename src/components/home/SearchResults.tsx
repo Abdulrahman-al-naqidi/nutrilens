@@ -46,11 +46,7 @@ export function SearchResults({ products }: { products: Product[] }) {
   }, [products, grade, sort]);
 
   return (
-<<<<<<< HEAD
     <section aria-label="Search results" className="rise mt-6">
-=======
-    <section aria-label="Search results" className="mt-6">
->>>>>>> upstream/main
       {/* Toolbar */}
       <div className="flex flex-col gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 sm:flex-row sm:items-center sm:justify-between dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-center gap-1.5">
@@ -115,17 +111,12 @@ export function SearchResults({ products }: { products: Product[] }) {
               " · filters and sorting apply to the top results only"}
           </p>
           <ul className="mt-3 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
-<<<<<<< HEAD
             {visible.map((p, index) => (
               <li
                 key={p.code}
                 className="reveal-flip"
                 style={{ "--i": index % 4 } as React.CSSProperties}
               >
-=======
-            {visible.map((p) => (
-              <li key={p.code}>
->>>>>>> upstream/main
                 <ProductCard product={p} />
               </li>
             ))}
@@ -157,11 +148,7 @@ function FilterChip({
       onClick={onClick}
       disabled={disabled}
       aria-pressed={active}
-<<<<<<< HEAD
       className={`btn-press rounded-full px-3 py-1 text-xs font-bold transition disabled:cursor-not-allowed disabled:opacity-40 ${
-=======
-      className={`rounded-full px-3 py-1 text-xs font-bold transition disabled:cursor-not-allowed disabled:opacity-40 ${
->>>>>>> upstream/main
         active
           ? activeClass
           : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"

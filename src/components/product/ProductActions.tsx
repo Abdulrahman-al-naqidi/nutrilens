@@ -64,19 +64,11 @@ export function ProductActions({ product }: ProductActionsProps) {
     <button
       type="button"
       onClick={handleShare}
-<<<<<<< HEAD
       className="btn-press inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-800 shadow-2xs transition-colors hover:bg-slate-50 dark:border-slate-800 dark:bg-[#1D2733] dark:text-slate-200 dark:hover:bg-slate-800"
     >
       {copied ? (
         <>
           <Check className="icon-pop h-3.5 w-3.5 text-emerald-500" />
-=======
-      className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-800 shadow-2xs transition-colors hover:bg-slate-50 dark:border-slate-800 dark:bg-[#1E293B] dark:text-slate-200 dark:hover:bg-slate-800"
-    >
-      {copied ? (
-        <>
-          <Check className="h-3.5 w-3.5 text-emerald-500" />
->>>>>>> upstream/main
           <span className="text-emerald-600 dark:text-emerald-400">
             Link Copied
           </span>

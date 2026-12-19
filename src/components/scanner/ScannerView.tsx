@@ -1,10 +1,6 @@
 "use client";
 
-<<<<<<< HEAD
 import { useCallback, useEffect, useRef, useState } from "react";
-=======
-import { useCallback, useRef, useState } from "react";
->>>>>>> upstream/main
 import { useRouter } from "next/navigation";
 import { Camera, ImageUp, Keyboard } from "lucide-react";
 import { LiveCameraPanel } from "./LiveCameraPanel";
@@ -15,10 +11,7 @@ import { LookupStatusCard } from "./LookupStatusCard";
 import {
   IDLE_STATUS,
   SCAN_MODES,
-<<<<<<< HEAD
   barcodeBars,
-=======
->>>>>>> upstream/main
   isValidBarcode,
   type ScanMode,
   type ScannerStatus,
@@ -30,7 +23,6 @@ const MODE_ICONS = {
   upload: ImageUp,
 } as const;
 
-<<<<<<< HEAD
 /** How long the 3D cinema plays before the product page opens (ms). */
 const CINEMA_MS = 2050;
 const CINEMA_REDUCED_MS = 250;
@@ -153,13 +145,10 @@ function ScanCinema({ code }: { code: string }) {
   );
 }
 
-=======
->>>>>>> upstream/main
 export function ScannerView() {
   const router = useRouter();
   const [mode, setMode] = useState<ScanMode>("camera");
   const [status, setStatus] = useState<ScannerStatus>(IDLE_STATUS);
-<<<<<<< HEAD
   const [cinemaCode, setCinemaCode] = useState<string | null>(null);
   const lastHandled = useRef<string | null>(null);
   const pushTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -169,9 +158,6 @@ export function ScannerView() {
       if (pushTimer.current) clearTimeout(pushTimer.current);
     };
   }, []);
-=======
-  const lastHandled = useRef<string | null>(null);
->>>>>>> upstream/main
 
   const reportStatus = useCallback((next: ScannerStatus) => {
     setStatus(next);
@@ -199,7 +185,6 @@ export function ScannerView() {
         barcode: code,
         message: `Barcode ${code} read. Opening the product analysis…`,
       });
-<<<<<<< HEAD
 
       // Play the 3D cinema while the product page is prefetched in the background.
       setCinemaCode(code);
@@ -214,9 +199,6 @@ export function ScannerView() {
         () => router.push(`/product/${code}`),
         reduceMotion ? CINEMA_REDUCED_MS : CINEMA_MS
       );
-=======
-      router.push(`/product/${code}`);
->>>>>>> upstream/main
     },
     [router]
   );
@@ -238,7 +220,6 @@ export function ScannerView() {
 
   return (
     <div className="flex flex-col gap-6">
-<<<<<<< HEAD
       {cinemaCode && <ScanCinema code={cinemaCode} />}
 
       <div className="rise flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
@@ -247,14 +228,6 @@ export function ScannerView() {
             Barcode Scanner
           </h1>
           <p className="mt-1 text-sm text-[#4D5D69] dark:text-slate-400">
-=======
-      <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-        <div>
-          <h1 className="text-2xl font-bold tracking-tight text-[#0F172A] dark:text-white">
-            Barcode Scanner
-          </h1>
-          <p className="mt-1 text-sm text-[#475569] dark:text-slate-400">
->>>>>>> upstream/main
             Scan with your camera, type an EAN/UPC code, or upload a package
             photo.
           </p>
@@ -264,11 +237,7 @@ export function ScannerView() {
           role="tablist"
           aria-label="Scanner input modes"
           onKeyDown={handleTabKeys}
-<<<<<<< HEAD
           className="inline-flex flex-wrap items-center gap-1 self-start rounded-2xl border border-slate-200 bg-slate-100/80 p-1 backdrop-blur-sm md:self-auto dark:border-slate-800 dark:bg-slate-900"
-=======
-          className="inline-flex flex-wrap items-center gap-1 self-start rounded-2xl border border-[#E2E8F0] bg-[#F1F5F9] p-1 md:self-auto dark:border-slate-800 dark:bg-slate-900"
->>>>>>> upstream/main
         >
           {SCAN_MODES.map((item) => {
             const Icon = MODE_ICONS[item.id];
@@ -284,7 +253,6 @@ export function ScannerView() {
                 aria-controls={`scan-panel-${item.id}`}
                 tabIndex={isActive ? 0 : -1}
                 onClick={() => selectMode(item.id)}
-<<<<<<< HEAD
                 className={`btn-press inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] sm:px-4 ${
                   isActive
                     ? "bg-white font-semibold text-slate-900 shadow-sm dark:bg-slate-800 dark:text-white"
@@ -292,15 +260,6 @@ export function ScannerView() {
                 }`}
               >
                 <Icon className={`h-4 w-4 ${isActive ? "icon-pop" : ""}`} key={isActive ? "on" : "off"} />
-=======
-                className={`inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] sm:px-4 ${
-                  isActive
-                    ? "bg-white font-semibold text-[#0F172A] shadow-sm dark:bg-slate-800 dark:text-white"
-                    : "text-[#475569] hover:text-[#0F172A] dark:text-slate-400 dark:hover:text-white"
-                }`}
-              >
-                <Icon className="h-4 w-4" />
->>>>>>> upstream/main
                 {item.label}
               </button>
             );
@@ -309,7 +268,6 @@ export function ScannerView() {
       </div>
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
-<<<<<<< HEAD
         <div className="rise lg:col-span-8" style={{ "--d": "120ms" } as React.CSSProperties}>
           <div
             key={mode}
@@ -317,13 +275,6 @@ export function ScannerView() {
             id={`scan-panel-${mode}`}
             aria-labelledby={`scan-tab-${mode}`}
             className="tab-in"
-=======
-        <div className="lg:col-span-8">
-          <div
-            role="tabpanel"
-            id={`scan-panel-${mode}`}
-            aria-labelledby={`scan-tab-${mode}`}
->>>>>>> upstream/main
           >
             {mode === "camera" && (
               <LiveCameraPanel onDetected={openProduct} onStatus={reportStatus} />
@@ -337,14 +288,10 @@ export function ScannerView() {
           </div>
         </div>
 
-<<<<<<< HEAD
         <aside
           className="rise flex flex-col gap-6 lg:col-span-4"
           style={{ "--d": "240ms" } as React.CSSProperties}
         >
-=======
-        <aside className="flex flex-col gap-6 lg:col-span-4">
->>>>>>> upstream/main
           <TestBarcodesCard onPick={openProduct} />
           <LookupStatusCard status={status} />
         </aside>
